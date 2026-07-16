@@ -1,0 +1,290 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Seal Paradise — พบกับแมวน้ำน่ารัก 5 สายพันธุ์จากทั่วโลก">
+  <title>Seal Paradise — โลกแห่งแมวน้ำน่ารัก</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Mali:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header class="header">
+    <div class="container header__inner">
+      <a href="#home" class="logo">
+        <span class="logo__icon" aria-hidden="true">
+          <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+            <ellipse cx="12" cy="14" rx="7" ry="5"/>
+            <circle cx="12" cy="9" r="4"/>
+            <circle cx="10.5" cy="8.5" r="0.6" fill="currentColor" stroke="none"/>
+            <path d="M5 14c-1.5 1-2 2.5-2 3.5"/>
+            <path d="M19 14c1.5 1 2 2.5 2 3.5"/>
+          </svg>
+        </span>
+        <span class="logo__text">Seal Paradise</span>
+      </a>
+      <nav class="nav" aria-label="เมนูหลัก">
+        <a href="#home" class="nav__link">หน้าแรก</a>
+        <a href="#seals" class="nav__link">แมวน้ำ</a>
+        <a href="#facts" class="nav__link">ข้อเท็จจริง</a>
+        <a href="#about" class="nav__link">เกี่ยวกับ</a>
+      </nav>
+      <button class="nav-toggle" aria-label="เปิดเมนู" aria-expanded="false">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <section id="home" class="hero">
+      <div class="container hero__inner">
+        <div class="hero__content fade-in">
+          <p class="hero__badge">ยินดีต้อนรับสู่โลกแมวน้ำ</p>
+          <h1 class="hero__title">Seal Paradise</h1>
+          <p class="hero__subtitle">
+            มารู้จักแมวน้ำน่ารัก 5 สายพันธุ์จากมหาสมุทร
+            ที่จะทำให้คุณยิ้มได้ทุกวัน
+          </p>
+          <a href="#seals" class="btn btn--primary">ดูแมวน้ำทั้งหมด</a>
+        </div>
+        <div class="hero__image fade-in">
+          <img src="images/teemo.jpg" alt="แมวน้ำน่ารักว่ายน้ำในทะเล" width="600" height="450" loading="eager">
+        </div>
+      </div>
+      <div class="hero__wave" aria-hidden="true">
+        <svg viewBox="0 0 1440 80" preserveAspectRatio="none">
+          <path d="M0,40 C360,80 720,0 1080,40 C1260,60 1380,50 1440,40 L1440,80 L0,80 Z" fill="#ffffff"/>
+        </svg>
+      </div>
+    </section>
+
+    <section id="seals" class="seals">
+      <div class="container">
+        <div class="section-header fade-in">
+          <h2 class="section-title">แมวน้ำ 5 สายพันธุ์น่ารัก</h2>
+          <p class="section-subtitle">แต่ละตัวมีเอกลักษณ์เฉพาะตัว มาทำความรู้จักกันเลย!</p>
+        </div>
+
+        <div class="seals__grid">
+
+          <article class="seal-card fade-in">
+            <div class="seal-card__image">
+              <img src="images/Harbor.png" alt="แมวน้ำ Harbor นอนบนหินริมทะเล" width="400" height="300" loading="lazy">
+            </div>
+            <div class="seal-card__body">
+              <h3 class="seal-card__name">แมวน้ำ Harbor</h3>
+              <p class="seal-card__latin">Phoca vitulina</p>
+              <p class="seal-card__desc">
+                ตัวเล็กน่ารัก ชอบนอนพักบนหินริมชายฝั่ง
+                ตาโตกลมโต มักเห็นได้บ่อยที่สุดในโลกแมวน้ำ
+              </p>
+              <ul class="seal-card__tags">
+                <li>ตัวเล็ก</li>
+                <li>ชอบนอนหิน</li>
+                <li>ตาโตน่ารัก</li>
+              </ul>
+            </div>
+          </article>
+
+          <article class="seal-card fade-in">
+            <div class="seal-card__image">
+              <img src="images/Ringed.jpg" alt="แมวน้ำ Ringed มีลายวงแหวนบนตัว" width="400" height="300" loading="lazy">
+            </div>
+            <div class="seal-card__body">
+              <h3 class="seal-card__name">แมวน้ำ Ringed</h3>
+              <p class="seal-card__latin">Pusa hispida</p>
+              <p class="seal-card__desc">
+                ตัวจิ๋วสุดน่ารัก มีลายวงแหวนสีอ่อนบนเกราะ
+                อาศัยในน้ำแข็งอาร์กติก เป็นสายพันธุ์ที่เล็กที่สุด
+              </p>
+              <ul class="seal-card__tags">
+                <li>ตัวจิ๋ว</li>
+                <li>ลายวงแหวน</li>
+                <li>อาร์กติก</li>
+              </ul>
+            </div>
+          </article>
+
+          <article class="seal-card fade-in">
+            <div class="seal-card__image">
+              <img src="images/Harp.jpg" alt="ลูกแมวน้ำ Harp ขนสีขาวฟู" width="400" height="300" loading="lazy">
+            </div>
+            <div class="seal-card__body">
+              <h3 class="seal-card__name">แมวน้ำ Harp</h3>
+              <p class="seal-card__latin">Pagophilus groenlandicus</p>
+              <p class="seal-card__desc">
+                ลูกแมวน้ำขาวฟูเหมือนตุ๊กตา ผู้ใหญ่มีลายพลั่วบนหลัง
+                เป็นหนึ่งในแมวน้ำที่น่ารักที่สุดในโลก
+              </p>
+              <ul class="seal-card__tags">
+                <li>ลูกขาวฟู</li>
+                <li>ลายพลั่ว</li>
+                <li>น่าเอ็นดู</li>
+              </ul>
+            </div>
+          </article>
+
+          <article class="seal-card fade-in">
+            <div class="seal-card__image">
+              <img src="images/Ribbon.png" alt="แมวน้ำ Ribbon มีลายริบบิ้นสีขาวบนตัว" width="400" height="300" loading="lazy">
+            </div>
+            <div class="seal-card__body">
+              <h3 class="seal-card__name">แมวน้ำ Ribbon</h3>
+              <p class="seal-card__latin">Histriophoca fasciata</p>
+              <p class="seal-card__desc">
+                มีลายริบบิ้นสีขาวสวยงามบนเกราะสีเข้ม
+                หายากและสง่างาม อาศัยในมหาสมุทรแปซิฟิกเหนือ
+              </p>
+              <ul class="seal-card__tags">
+                <li>ลายริบบิ้น</li>
+                <li>หายาก</li>
+                <li>สวยงาม</li>
+              </ul>
+            </div>
+          </article>
+
+          <article class="seal-card fade-in">
+            <div class="seal-card__image">
+              <img src="images/Bearded.png" alt="แมวน้ำเครามีหนวดยาวน่าเอ็นดู" width="400" height="300" loading="lazy">
+            </div>
+            <div class="seal-card__body">
+              <h3 class="seal-card__name">แมวน้ำเครา</h3>
+              <p class="seal-card__latin">Erignathus barbatus</p>
+              <p class="seal-card__desc">
+                มีหนวดเครายาวน่าเอ็นดู หน้าตาขำๆ แต่ใจดี
+                ว่ายน้ำเก่งและชอบร้องเพลงใต้น้ำ
+              </p>
+              <ul class="seal-card__tags">
+                <li>หนวดเครา</li>
+                <li>หน้าขำ</li>
+                <li>ร้องเพลง</li>
+              </ul>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <section id="facts" class="facts">
+      <div class="container">
+        <div class="section-header fade-in">
+          <h2 class="section-title">ข้อเท็จจริงน่ารู้</h2>
+          <p class="section-subtitle">รู้หรือไม่? แมวน้ำมีเรื่องน่าสนใจมากมาย!</p>
+        </div>
+
+        <div class="facts__grid">
+          <div class="fact-card fade-in">
+            <span class="fact-card__icon" aria-hidden="true">
+              <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"/>
+              </svg>
+            </span>
+            <h3 class="fact-card__title">นอนท่า "บานาน่า"</h3>
+            <p class="fact-card__text">
+              แมวน้ำชอบนอนท่าโค้งเหมือนกล้วยบานาน่า
+              เพื่อเก็บความอบอุ่นและพักผ่อน
+            </p>
+          </div>
+          <div class="fact-card fade-in">
+            <span class="fact-card__icon" aria-hidden="true">
+              <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M18 11V6a2 2 0 0 0-4 0v5"/>
+                <path d="M14 10V4a2 2 0 0 0-4 0v6"/>
+                <path d="M10 10.5V6a2 2 0 0 0-4 0v8"/>
+                <path d="M18 8a2 2 0 1 1 4 0v6a8 8 0 0 1-8 8h-2c-2.8 0-4.5-.86-5.99-2.34"/>
+                <path d="M6 18a2 2 0 0 0 4 0v-5"/>
+              </svg>
+            </span>
+            <h3 class="fact-card__title">ตบมือได้!</h3>
+            <p class="fact-card__text">
+              แมวน้ำใช้ครีบหน้าตบน้ำเพื่อว่ายท่า
+              และสื่อสารกับเพื่อนๆ ใต้น้ำ
+            </p>
+          </div>
+          <div class="fact-card fade-in">
+            <span class="fact-card__icon" aria-hidden="true">
+              <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M17.7 7.7a2.5 2.5 0 1 1 1.8 4.3H2"/>
+                <path d="M9.6 4.6A2 2 0 1 1 11 8H2"/>
+                <path d="M12.6 19.4A2 2 0 1 0 14 16H2"/>
+              </svg>
+            </span>
+            <h3 class="fact-card__title">กลั้นหายใจเก่ง</h3>
+            <p class="fact-card__text">
+              แมวน้ำบางตัวดำน้ำได้นานถึง 2 ชั่วโมง
+              และกลั้นหายใจลึกถึง 300 เมตร
+            </p>
+          </div>
+          <div class="fact-card fade-in">
+            <span class="fact-card__icon" aria-hidden="true">
+              <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M12 22a7 7 0 0 0 7-7c0-2-1-3.9-3-5.5s-3.9-4-4-6.5c-.1-2.5-.8-3-2.5-3s-2.4.5-2.5 3c-.1 2.5-1.9 4.9-4 6.5C2 11.1 1 13 1 15a7 7 0 0 0 7 7z"/>
+              </svg>
+            </span>
+            <h3 class="fact-card__title">นมเข้มข้นมาก</h3>
+            <p class="fact-card__text">
+              นมแมวน้ำมีไขมันสูงถึง 50%
+              ลูกแมวน้ำโตเร็วมากในไม่กี่สัปดาห์
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="about" class="about">
+      <div class="container">
+        <div class="about__inner fade-in">
+          <h2 class="section-title">เกี่ยวกับ Seal Paradise</h2>
+          <p class="about__text">
+            Seal Paradise เป็นเว็บไซต์เล็กๆ ที่รวบรวมข้อมูลแมวน้ำน่ารัก
+            เพื่อให้ทุกคนได้รู้จักและรักแมวน้ำมากขึ้น
+            แมวน้ำเป็นสัตว์เลี้ยงลูกด้วยนมที่อาศัยทั้งบนบกและในน้ำ
+            พวกเขามีบทบาทสำคัญในระบบนิเวศทางทะเล
+          </p>
+          <p class="about__text about__text--icons">
+            มาร่วมกันอนุรักษ์มหาสมุทรและเพื่อนแมวน้ำของเรากันนะ!
+            <span class="inline-icons" aria-hidden="true">
+              <svg class="icon icon--inline" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M2 6c.6.5 1.2 1 2.5 1 2.5 0 2.5-2 5-2 2.6 0 2.4 2 5 2 2.5 0 2.5-2 5-2 1.3 0 1.9.5 2.5 1"/>
+                <path d="M2 12c.6.5 1.2 1 2.5 1 2.5 0 2.5-2 5-2 2.6 0 2.4 2 5 2 2.5 0 2.5-2 5-2 1.3 0 1.9.5 2.5 1"/>
+                <path d="M2 18c.6.5 1.2 1 2.5 1 2.5 0 2.5-2 5-2 2.6 0 2.4 2 5 2 2.5 0 2.5-2 5-2 1.3 0 1.9.5 2.5 1"/>
+              </svg>
+              <svg class="icon icon--inline" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                <ellipse cx="12" cy="14" rx="7" ry="5"/>
+                <circle cx="12" cy="9" r="4"/>
+                <circle cx="10.5" cy="8.5" r="0.6" fill="currentColor" stroke="none"/>
+                <path d="M5 14c-1.5 1-2 2.5-2 3.5"/>
+                <path d="M19 14c1.5 1 2 2.5 2 3.5"/>
+              </svg>
+            </span>
+          </p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer__inner">
+      <p class="footer__logo">
+        <svg class="icon icon--footer" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <ellipse cx="12" cy="14" rx="7" ry="5"/>
+          <circle cx="12" cy="9" r="4"/>
+          <circle cx="10.5" cy="8.5" r="0.6" fill="currentColor" stroke="none"/>
+          <path d="M5 14c-1.5 1-2 2.5-2 3.5"/>
+          <path d="M19 14c1.5 1 2 2.5 2 3.5"/>
+        </svg>
+        Seal Paradise
+      </p>
+      <p class="footer__copy">&copy; 2026 Seal Paradise. สร้างด้วยความรักแมวน้ำ</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
